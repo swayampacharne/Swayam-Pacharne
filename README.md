@@ -1,55 +1,114 @@
 
-<h1 align="center">Hi 👋, I'm Swayam Pacharne</h1>
+<div align="center">
 
-<h3 align="center">
-B.Tech CSE + AI Student | Aspiring Developer
-</h3>
+# SWAYAM PACHARNE
 
-<p align="center">
-  Passionate about programming, artificial intelligence,
-  and building creative projects.
-</p>
+### `B.TECH CSE + ARTIFICIAL INTELLIGENCE`
 
----
+**THINK BEYOND CODE. BUILD BEYOND LIMITS.**
 
-### 👨‍💻 About Me
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-white?style=for-the-badge&labelColor=000000" />
 
-- 🎓 B.Tech Student in Computer Science + AI
-- 💻 Interested in Python and Web Development
-- 🌱 Currently learning programming and development
-- 🚀 Exploring Artificial Intelligence and new technologies
-- 🎯 Goal: Become a skilled software developer
+<br/>
 
-### 🛠️ Languages & Technologies
+[![Python](https://img.shields.io/badge/Python-FFFFFF?style=flat-square&logo=python&logoColor=000000)](https://python.org)
+[![HTML5](https://img.shields.io/badge/HTML5-FFFFFF?style=flat-square&logo=html5&logoColor=000000)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-FFFFFF?style=flat-square&logo=css3&logoColor=000000)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-FFFFFF?style=flat-square&logo=javascript&logoColor=000000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js" />
-</p>
-
-### 📚 Currently Learning
-
-- Python Programming
-- Frontend Web Development
-- JavaScript
-- Artificial Intelligence
-
-### 🚀 My Goals
-
-- Build real-world projects
-- Improve problem-solving skills
-- Learn new technologies
-- Contribute to open-source projects
-
-### 📊 GitHub Statistics
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
-</p>
+</div>
 
 ---
 
-<h3 align="center">✨ Learning Today, Building Tomorrow ✨</h3>
+## `01 // INTRODUCTION`
+
+```text
+Name       : Swayam Pacharne
+Education  : B.Tech CSE + AI
+Field      : Computer Science & Artificial Intelligence
+Interests  : Programming | Web Development | AI
+Mindset    : Learn. Experiment. Create.
+```
+
+I'm a Computer Science and Artificial Intelligence student
+interested in exploring technology, writing code, and
+turning creative ideas into practical projects.
+
+I believe in learning through experimentation and
+building something new every day.
+
+---
+
+## `02 // TECH ARSENAL`
+
+| TECHNOLOGY | AREA |
+|:---|:---|
+| Python | Programming |
+| HTML5 | Web Structure |
+| CSS3 | Web Styling |
+| JavaScript | Web Interactivity |
+
+---
+
+## `03 // CURRENT OPERATIONS`
+
+- Exploring Artificial Intelligence.
+- Strengthening Python programming.
+- Building websites using HTML, CSS and JavaScript.
+- Improving logical and problem-solving skills.
+- Creating beginner-friendly projects.
+
+---
+
+## `04 // DEVELOPER PHILOSOPHY`
+
+```python
+class Developer:
+
+    def __init__(self):
+        self.name = "Swayam Pacharne"
+        self.field = "CSE + AI"
+        self.languages = [
+            "Python",
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ]
+
+    def mindset(self):
+        return "Never stop learning."
+
+    def build(self):
+        return "Ideas into reality."
+
+
+me = Developer()
+
+print(me.mindset())
+print(me.build())
+```
+
+---
+
+## `05 // THE ROAD AHEAD`
+
+```text
+[✓] Start Programming
+[✓] Learn Web Development
+[ ] Master Python
+[ ] Explore AI & Machine Learning
+[ ] Build Advanced Projects
+[ ] Contribute to Open Source
+```
+
+---
+
+<div align="center">
+
+### `CODE IS MY TOOL. CURIOSITY IS MY ENGINE.`
+
+**SWAYAM PACHARNE**
+
+<sub>© 2026 | BUILDING MY DIGITAL FUTURE</sub>
+
+</div>
