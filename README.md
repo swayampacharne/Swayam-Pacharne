@@ -1,98 +1,55 @@
 
-\<! — SWAYAM PACHARNE -->
+<h1 align="center">Hi 👋, I'm Swayam Pacharne</h1>
 
-\<div align="center">
+<h3 align="center">
+B.Tech CSE + AI Student | Aspiring Developer
+</h3>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:142B55,100:00D9FF&height=200&section=header&text=SWAYAM.exe&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20ONE%20LINE%20AT%20A%20TIME&descSize=13&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:142B55,100:00D9FF\&height=200\&section=header\&text=SWAYAM.exe\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=BUILDING%20THE%20FUTURE%20ONE%20LINE%20AT%20A%20TIME\&descSize=13\&descAlignY=58\&animation=fadeIn)" width="100%"/>
-
-# 👨‍💻 SWAYAM PACHARNE
-
-### `B.Tech CSE + AI Student` | `Aspiring Developer`
-
-**Learning • Building • Experimenting • Innovating**
-
-
-
-\</div>
+<p align="center">
+  Passionate about programming, artificial intelligence,
+  and building creative projects.
+</p>
 
 ---
 
-## ⚡ ABOUT ME
+### 👨‍💻 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Swayam Pacharne"
-        self.education = "B.Tech CSE + AI"
-        self.year = "First Year"
-        self.skills = ["Python", "JavaScript", "HTML", "CSS"]
-        self.interests = ["AI", "Web Development", "Programming"]
-        self.current_status = "Learning and Building"
+- 🎓 B.Tech Student in Computer Science + AI
+- 💻 Interested in Python and Web Development
+- 🌱 Currently learning programming and development
+- 🚀 Exploring Artificial Intelligence and new technologies
+- 🎯 Goal: Become a skilled software developer
 
-    def motto(self):
-        return "Consistency > Perfection"
+### 🛠️ Languages & Technologies
 
-me = Developer()
-```
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js" />
+</p>
 
-- 🎓 First-Year Computer Science & Artificial Intelligence student.
-- 🐍 Exploring Python programming and problem-solving.
-- 🌐 Learning frontend web development.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🚀 Building projects and documenting my learning journey.
+### 📚 Currently Learning
 
-## 🛠️ TECH STACK
+- Python Programming
+- Frontend Web Development
+- JavaScript
+- Artificial Intelligence
 
-\<div align="center">
+### 🚀 My Goals
 
-### Languages & Web Technologies
+- Build real-world projects
+- Improve problem-solving skills
+- Learn new technologies
+- Contribute to open-source projects
 
-\<img src="[https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark](https://skillicons.dev/icons?i=python,javascript,html,css\&theme=dark)" />
+### 📊 GitHub Statistics
 
-### Tools
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
-
-\</div>
-
-## 🎯 CURRENT MISSION
-
-- [x] Start my developer journey
-- [x] Learn Python fundamentals
-- [x] Learn HTML and CSS
-- [ ] Improve JavaScript skills
-- [ ] Master Git and GitHub
-- [ ] Build real-world projects
-- [ ] Explore AI and Machine Learning
-
-## 📊 GITHUB ANALYTICS
-
-\<div align="center">
-
-\<img src="[https://github-readme-stats.vercel.app/api?username=swayampacharne&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=swayampacharne\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00D9FF\&icon_color=00D9FF\&text_color=FFFFFF)" width="95%"/>
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=swayampacharne&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=swayampacharne\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00D9FF\&text_color=FFFFFF)" width="70%"/>
-
-\<img src="[https://streak-stats.demolab.com?user=swayampacharne&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=swayampacharne\&theme=tokyonight\&hide_border=true\&background=050816\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF)" width="95%"/>
-
-\</div>
-
-## 🌐 CONNECT
-
-\<div align="center">
-
-
-
-\</div>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
-\<div align="center">
-
-### `> SYSTEM STATUS: LEARNING_MODE`
-
-**"The best way to predict the future is to build it."**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:142B55,100:050816&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:142B55,100:050816\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+<h3 align="center">✨ Learning Today, Building Tomorrow ✨</h3>
