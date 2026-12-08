@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="swayam-github-banner.jpg"
+       width="100%"
+       alt="Swayam Pacharne GitHub Banner">
+</p>
+
 
 <div align="center">
 
